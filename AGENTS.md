@@ -9,7 +9,7 @@ repository, so nothing here relies on one. `CLAUDE.md` holds `@AGENTS.md`: edit 
 
 ## Before a change
 
-- The checks are the steps of `.github/workflows/ci.yml`: run each of them before a commit. That file is the list, and this primer does not repeat it. The tests call `python3` (with `jsonschema`) and `bun`, so both must be installed.
+- CI is `.github/workflows/ci.yml`: run its steps before a commit. This primer does not repeat them. The tests call `python3` (with `jsonschema`) and `bun`, so both must be installed.
 - Branch off `main` before the first edit. A change lands through a pull request on `broomva/identity`; do not push to `main`.
 
 ## What the files here do not say
