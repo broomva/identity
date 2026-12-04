@@ -9,8 +9,7 @@ repository, so nothing here relies on one. `CLAUDE.md` holds `@AGENTS.md`: edit 
 
 ## Before a change
 
-- Run `bash scripts/ci.sh` before a commit: it generates the bindings and runs fmt, clippy, the tests and the mutation run. The tests call `python3` (with `jsonschema`) and `bun`, so both must be installed.
-- CI also runs `bash scripts/acceptance/identity.sh --goldens --mutants --selftest`.
+- The checks are the steps of `.github/workflows/ci.yml`: run each of them before a commit. That file is the list, and this primer does not repeat it. The tests call `python3` (with `jsonschema`) and `bun`, so both must be installed.
 - Branch off `main` before the first edit. A change lands through a pull request on `broomva/identity`; do not push to `main`.
 
 ## What the files here do not say
